@@ -1,0 +1,7 @@
+# Entries for the Gallery page (/gallery/).
+#
+# Add one of these per image, then drop the actual image file into
+# images/gallery/. Caption is optional.
+#
+# - image: some-photo.jpg
+#   caption: "A short caption"

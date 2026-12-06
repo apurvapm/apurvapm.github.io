@@ -1,0 +1,42 @@
+---
+layout: archive
+title: "Gallery"
+permalink: /gallery/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% if site.data.gallery and site.data.gallery.size > 0 %}
+<div class="gallery-grid">
+  {% for item in site.data.gallery %}
+  <figure class="gallery-item">
+    <img src="{{ base_path }}/images/gallery/{{ item.image }}" alt="{{ item.caption | default: '' }}">
+    {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
+  </figure>
+  {% endfor %}
+</div>
+<style>
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1em;
+    margin-top: 1em;
+  }
+  .gallery-item { margin: 0; }
+  .gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+  }
+  .gallery-item figcaption {
+    font-size: 0.85em;
+    color: #666;
+    margin-top: 0.4em;
+  }
+</style>
+{% else %}
+<p>Nothing here yet — check back soon.</p>
+{% endif %}

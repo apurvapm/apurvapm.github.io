@@ -8,5 +8,11 @@ main:
   - title: "Projects"
     url: /portfolio/
 
+  - title: "Interests"
+    url: /interests/
+
+  - title: "Gallery"
+    url: /gallery/
+
   - title: "CV"
     url: /cv/
