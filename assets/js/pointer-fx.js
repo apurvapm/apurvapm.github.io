@@ -71,9 +71,9 @@
 
   // -- node system --
   var nodes = [];
-  var maxNodes = 70;
-  var spawnSpacing = 22; // px travelled between spawns
-  var linkDistance = 110; // px: max distance for a connecting line
+  var maxNodes = 50;
+  var spawnSpacing = 26; // px travelled between spawns
+  var linkDistance = 100; // px: max distance for a connecting line
   var previousPoint = null;
   var carriedDistance = 0;
 
@@ -82,7 +82,7 @@
       x: x,
       y: y,
       life: 1,
-      decay: 0.006 + Math.random() * 0.006,
+      decay: 0.012 + Math.random() * 0.01,
     });
     if (nodes.length > maxNodes) {
       nodes.splice(0, nodes.length - maxNodes);
@@ -139,7 +139,7 @@
         if (strength <= 0.01) continue;
 
         ctx.strokeStyle =
-          "rgba(" + accentRGB.join(",") + "," + (strength * 0.5).toFixed(3) + ")";
+          "rgba(" + accentRGB.join(",") + "," + (strength * 0.22).toFixed(3) + ")";
         ctx.lineWidth = 1;
         ctx.beginPath();
         ctx.moveTo(a.x, a.y);
@@ -152,8 +152,8 @@
       var n = nodes[k];
       ctx.beginPath();
       ctx.fillStyle =
-        "rgba(" + accentRGB.join(",") + "," + (n.life * 0.85).toFixed(3) + ")";
-      ctx.arc(n.x, n.y, 2.2, 0, Math.PI * 2);
+        "rgba(" + accentRGB.join(",") + "," + (n.life * 0.4).toFixed(3) + ")";
+      ctx.arc(n.x, n.y, 1.7, 0, Math.PI * 2);
       ctx.fill();
       n.life -= n.decay;
     }
