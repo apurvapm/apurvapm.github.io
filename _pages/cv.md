@@ -22,5 +22,5 @@ Skills
 
 Projects
 ======
-See the [Projects page](/portfolio/) for details, including [hex9](https://apurvapm.github.io/hex9/),
+See the [Interests & Projects page](/interests/) for details, including [hex9](https://apurvapm.github.io/hex9/),
 an AlphaZero-style agent for 9×9 Hex that runs in the browser.

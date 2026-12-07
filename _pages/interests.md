@@ -1,9 +1,29 @@
 ---
 layout: single
-title: "Interests & Ongoing Projects"
+title: "Interests & Projects"
 permalink: /interests/
 author_profile: true
 ---
+
+Projects
+======
+
+**[hex9](https://apurvapm.github.io/hex9/) — an AlphaZero-style agent for 9×9 Hex**
+
+![hex9 board mid-game](/images/hex9-thumbnail.png)
+
+[Play it in your browser →](https://apurvapm.github.io/hex9/)
+&nbsp;|&nbsp;
+[Source on GitHub →](https://github.com/apurvapm/hex9)
+
+A hex game on 9X9 board. Red player connects top to bottom, blue player connects left to right.
+Alpha-zero style agent trained using MCTS and PUCT.
+
+Full write-up of the verification methodology, search comparisons, and
+training results is in the [project README](https://github.com/apurvapm/hex9#readme).
+
+Interests
+======
 
 Projects / areas I am interested in / currently working on.
 
