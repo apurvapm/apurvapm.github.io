@@ -1,0 +1,36 @@
+/* ==========================================================================
+   ANIMATED BACKGROUND GRADIENT
+   ========================================================================== */
+
+html,
+body {
+  background-color: transparent;
+}
+
+#gradient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--animated-gradient);
+  background-size: 400% 400%;
+  animation: gradient-shift 22s ease infinite;
+  pointer-events: none;
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #gradient-bg {
+    animation: none;
+  }
+}

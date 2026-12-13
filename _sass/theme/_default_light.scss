@@ -44,5 +44,10 @@ $sidebar-screen-min-width   : 1024px;
     --global-text-color                 : #{$dark-gray};
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$lighter-gray};
+    --animated-gradient                 : linear-gradient(
+        -45deg,
+        #A8E6CF, #C4F1E0, #D6F5F5, #DCEEFF,
+        #F2F7AE, #DDF3B5, #BFEBC5, #A5E5D0
+    );
 }
 

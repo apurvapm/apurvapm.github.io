@@ -52,5 +52,6 @@ html[data-theme="dark"] {
     --global-text-color                 : #{$text};
     --global-text-color-light           : #f3f3f3;
     --global-thead-color                : #{$background-lighter};
+    --animated-gradient                 : linear-gradient(-45deg, #2b5876, #4e4376);
 }
 
