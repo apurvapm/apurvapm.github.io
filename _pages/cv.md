@@ -13,6 +13,10 @@ Education
 ======
 * B.Tech in Computer Science and Engineering, IIT Madras, 2023–2027
 
+Awards
+======
+* NeurIPS 2026 Women in Machine Learning (WiML) Travel Award
+
 Skills
 ======
 * C++, Python

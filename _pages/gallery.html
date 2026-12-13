@@ -8,33 +8,70 @@ author_profile: true
 {% include base_path %}
 
 {% if site.data.gallery and site.data.gallery.size > 0 %}
-<div class="gallery-grid">
-  {% for item in site.data.gallery %}
-  <figure class="gallery-item">
-    <img src="{{ base_path }}/images/gallery/{{ item.image }}" alt="{{ item.caption | default: '' }}">
-    {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
-  </figure>
+  {% assign grouped = site.data.gallery | group_by: "category" %}
+  {% for group in grouped %}
+    {% if group.name and group.name != "" %}
+      <h2 class="gallery-section-title">{{ group.name }}</h2>
+    {% endif %}
+    <div class="gallery-grid">
+      {% for item in group.items %}
+      <figure class="gallery-item">
+        <img src="{{ base_path }}/images/gallery/{{ item.image }}" alt="{{ item.caption | default: '' }}">
+        {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
   {% endfor %}
-</div>
 <style>
+  .gallery-section-title {
+    margin-top: 2em;
+    margin-bottom: 0.6em;
+  }
+  .gallery-section-title:first-of-type {
+    margin-top: 1em;
+  }
   .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 1em;
     margin-top: 1em;
   }
-  .gallery-item { margin: 0; }
+  .gallery-item {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 6px;
+    cursor: pointer;
+  }
   .gallery-item img {
     width: 100%;
     height: 220px;
     object-fit: cover;
-    border-radius: 6px;
     display: block;
+    transition: transform 0.35s ease;
+  }
+  .gallery-item:hover img,
+  .gallery-item:focus-within img {
+    transform: scale(1.08);
   }
   .gallery-item figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    padding: 1.6em 0.8em 0.6em;
     font-size: 0.85em;
-    color: #666;
-    margin-top: 0.4em;
+    color: #fff;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+  .gallery-item:hover figcaption,
+  .gallery-item:focus-within figcaption {
+    opacity: 1;
+    transform: translateY(0);
   }
 </style>
 {% else %}

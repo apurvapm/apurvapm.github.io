@@ -1,7 +1,81 @@
 # Entries for the Gallery page (/gallery/).
 #
 # Add one of these per image, then drop the actual image file into
-# images/gallery/. Caption is optional.
+# images/gallery/. Caption is optional. `category` groups photos into
+# sections on the page (new category names just work, in first-seen order).
 #
 # - image: some-photo.jpg
 #   caption: "A short caption"
+#   category: "Some Section"
+
+- image: presenting-poster.jpg
+  caption: "Presenting my poster at the NeurIPS 2026 WiML Workshop"
+  category: "NeurIPS 2026"
+
+- image: icc-1.jpg
+  caption: "ICC Sydney, the NeurIPS 2026 venue"
+  category: "NeurIPS 2026"
+
+- image: icc-2.jpg
+  caption: "ICC Sydney exhibition centre"
+  category: "NeurIPS 2026"
+
+- image: wiml-event.jpg
+  caption: "At the Women in Machine Learning (WiML) workshop"
+  category: "NeurIPS 2026"
+
+- image: tiktok-entertainment-center.jpg
+  caption: "A keynote at the TikTok Entertainment Centre, ICC Sydney"
+  category: "NeurIPS 2026"
+
+- image: poster-01.jpg
+  caption: "TTT-Consolidate: Consolidating Reasoning with Test-Time Training (EPFL)"
+  category: "Posters I Found Interesting"
+
+- image: poster-02.jpg
+  caption: "AgentWeave: Efficient Distributed Agent Serving via Flow Decomposition"
+  category: "Posters I Found Interesting"
+
+- image: poster-03.jpg
+  caption: "Causal Heteroscedastic Structure Learning From Incomplete Temporal Data (EPFL)"
+  category: "Posters I Found Interesting"
+
+- image: poster-04.jpg
+  caption: "Just Ramp-Up: Debiasing Regression-Based Causal Estimation under Network Interference (Tsinghua)"
+  category: "Posters I Found Interesting"
+
+- image: poster-05.jpg
+  caption: "Announced Breaks Separate Conformal Reliability from Frequency Calibration (Columbia)"
+  category: "Posters I Found Interesting"
+
+- image: poster-06.jpg
+  caption: "Spectral Transformer Neural Processes"
+  category: "Posters I Found Interesting"
+
+- image: poster-07.jpg
+  caption: "The 100x Challenge: Compression-First Research Pipeline for Bandwidth-Constrained Regions (IIT Madras Zanzibar)"
+  category: "Posters I Found Interesting"
+
+- image: poster-08.jpg
+  caption: "EntropyCache: Decoded Token Entropy Guided KV Caching for Diffusion Language Models"
+  category: "Posters I Found Interesting"
+
+- image: poster-09.jpg
+  caption: "Extracting Governing Equations from Latent Dynamics via Multi-View Contrastive Learning (EPFL)"
+  category: "Posters I Found Interesting"
+
+- image: darling-harbour-1.jpg
+  caption: "Darling Harbour, Sydney"
+  category: "Darling Harbour, Sydney"
+
+- image: darling-harbour-2.jpg
+  caption: "Darling Harbour, Sydney"
+  category: "Darling Harbour, Sydney"
+
+- image: darling-harbour-3.jpg
+  caption: "Darling Harbour at night"
+  category: "Darling Harbour, Sydney"
+
+- image: darling-harbour-4.jpg
+  caption: "Darling Harbour at night"
+  category: "Darling Harbour, Sydney"
