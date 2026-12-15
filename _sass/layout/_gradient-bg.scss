@@ -7,6 +7,14 @@ body {
   background-color: transparent;
 }
 
+/* Let the moving gradient show through the top nav bar too, instead of
+   it sitting on its own opaque strip. */
+.masthead,
+.masthead__menu-item,
+.greedy-nav {
+  background: transparent;
+}
+
 #gradient-bg {
   position: fixed;
   inset: 0;
