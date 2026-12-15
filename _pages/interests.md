@@ -65,6 +65,29 @@ Projects / areas I am interested in / currently working on.
 Projects
 ======
 
+**[liar's dice](https://apurvapm.github.io/liars-dice/) — probability, Bayesian inference and equilibrium play**
+
+<a class="project-card" href="https://apurvapm.github.io/liars-dice/" target="_blank" rel="noopener">
+  <img src="/images/liars-dice-thumbnail.svg" alt="Illustration of dice and poker chips on a table">
+  <span class="project-card__caption">Play against Random, Binomial&#8209;EV, Bayesian and CFR+ equilibrium bots in your browser</span>
+</a>
+
+[Play it in your browser →](https://apurvapm.github.io/liars-dice/)
+&nbsp;|&nbsp;
+[Source on GitHub →](https://github.com/apurvapm/liars-dice)
+
+A full probabilistic treatment of the bluffing game **Liar's Dice (Perudo)**, built in
+five parts: exact bid odds; a Bayesian opponent model that infers an opponent's hidden
+dice from their bids; a CFR+ solver for the Nash equilibrium of the heads-up one-die
+game (exploitability of 8&nbsp;&times;&nbsp;10&#8315;&#8310; chips/game after 1,000
+iterations); exact exploitability measurements for every agent; and seeded tournaments
+analysed with confidence intervals and Elo ratings.
+
+Full methodology, equilibrium analysis, and tournament results are in the
+[project README](https://github.com/apurvapm/liars-dice#readme).
+
+---
+
 **[hex9](https://apurvapm.github.io/hex9/) — an AlphaZero-style agent for 9×9 Hex**
 
 ![hex9 board mid-game](/images/hex9-thumbnail.png)
@@ -78,3 +101,44 @@ Alpha-zero style agent trained using MCTS and PUCT.
 
 Full write-up of the verification methodology, search comparisons, and
 training results is in the [project README](https://github.com/apurvapm/hex9#readme).
+
+<style>
+  .project-card {
+    display: block;
+    position: relative;
+    max-width: 32em;
+    margin: 1em 0 0.6em;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid var(--global-border-color, #ddd);
+  }
+  .project-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.35s ease;
+  }
+  .project-card:hover img,
+  .project-card:focus img {
+    transform: scale(1.08);
+  }
+  .project-card__caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    padding: 1.6em 1em 0.7em;
+    font-size: 0.85em;
+    color: #fff;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0));
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+  .project-card:hover .project-card__caption,
+  .project-card:focus .project-card__caption {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
