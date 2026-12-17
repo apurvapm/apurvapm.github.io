@@ -12,7 +12,7 @@ Projects / areas I am interested in / currently working on.
 
 * **Market making** — queue position modeling and market response modeling. Much
   like a game such as chess: a small set of rules, an opponent, and a search
-  over the consequences of a move. *(Repo coming soon.)*
+  over the consequences of a move. [queue-position-adverse-selection](https://github.com/apurvapm/queue-position-adverse-selection)
 
 * **Microbenchmarking and optimization** — and exploring whether it can be
   automated. [low-latency-cpp-LOB](https://github.com/apurvapm/low-latency-cpp-LOB)
