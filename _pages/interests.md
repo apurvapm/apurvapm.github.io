@@ -27,7 +27,7 @@ Projects / areas I am interested in / currently working on.
   I'll be presenting this as a poster at **NeurIPS 2026 in Sydney** — if you're
   attending, I'd love to meet and discuss research.
 
-* **Speed cubing**
+* <strong class="cube-text"><span>S</span><span>p</span><span>e</span><span>e</span><span>d</span><span>&nbsp;</span><span>c</span><span>u</span><span>b</span><span>i</span><span>n</span><span>g</span></strong>
 
 <details class="cube-quote">
 <summary>“There are 901 quadrillion possible configurations of a rubik's cube, yet no matter how it is scrambled, it can theoretically be restored within 20 or fewer moves. All you have to do is find it.”</summary>
@@ -59,6 +59,18 @@ Projects / areas I am interested in / currently working on.
     margin-top: 0.8em;
     padding-left: 1em;
     border-left: 3px solid var(--global-border-color, #ddd);
+  }
+
+  .cube-text span:nth-child(6n+1) { color: #b71234; }
+  .cube-text span:nth-child(6n+2) { color: #ff5800; }
+  .cube-text span:nth-child(6n+3) { color: #ffd500; }
+  .cube-text span:nth-child(6n+4) { color: #009b48; }
+  .cube-text span:nth-child(6n+5) { color: #0051ba; }
+  .cube-text span:nth-child(6n+6) {
+    color: #ffffff;
+    -webkit-text-stroke: 0.6px #23262b;
+    text-stroke: 0.6px #23262b;
+    paint-order: stroke fill;
   }
 </style>
 
