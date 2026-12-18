@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 I'm an undergraduate student in Computer Science at IIT Madras, interested in
-math, algorithms, machine learning, and systems programming. I like building fast algorithms and systems.
+math, algorithms and machine learning. I like building fast algorithms and systems.
 
 **I'll be at NeurIPS 2026 in Sydney, presenting a poster** — if you're attending too,
 I'd love to meet and talk research.
