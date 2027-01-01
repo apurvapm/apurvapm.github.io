@@ -13,5 +13,4 @@ math, algorithms and machine learning. I like building fast algorithms and syste
 **I'll be at NeurIPS 2026 in Sydney, presenting a poster** — if you're attending too,
 I'd love to meet and talk research.
 
-Have a look at [my interests and projects](/interests/) or my [CV](/cv/), or reach out at
-at my mail.
+Have a look at [my interests and projects](/interests/) or my [CV](/cv/), or reach out at my mail.
