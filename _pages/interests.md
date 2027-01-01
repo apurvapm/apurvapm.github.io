@@ -114,6 +114,13 @@ Alpha-zero style agent trained using MCTS and PUCT.
 Full write-up of the verification methodology, search comparisons, and
 training results is in the [project README](https://github.com/apurvapm/hex9#readme).
 
+Notes
+======
+
+* **Linear Algebra** — [notes](https://github.com/apurvapm/Linear-Algebra-notes/tree/main)
+* **Algorithmic Game Theory** — [notes (PDF)](https://github.com/apurvapm/Algorithmic-Game-Theory/blob/main/Game_Theory.pdf)
+* **Convex Optimization** *(coming soon)*
+
 <style>
   .project-card {
     display: block;
